@@ -686,7 +686,7 @@ def main():
         - 🆕 PDF Report Generation
         """)
         st.markdown("---")
-        st.markdown("**Lugas Raka** - Product Manager & Developer")
+        st.markdown("**Raka Adrianto** - Product Manager & Developer")
         st.markdown("[LinkedIn](https://www.linkedin.com/in/lugasraka/)")
 
     # Load data

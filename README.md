@@ -360,6 +360,6 @@ Built with:
 
 ## About the Creator
 
-**Lugas Raka** - Product Manager & Developer
+**Raka Adrianto** - Product Manager & Developer
 
 Connect on LinkedIn: [https://www.linkedin.com/in/lugasraka/](https://www.linkedin.com/in/lugasraka/)
