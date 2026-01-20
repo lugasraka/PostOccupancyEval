@@ -345,8 +345,8 @@ For issues or questions:
 2. Review `.env.example` for configuration options
 3. Test with `sample_data.csv` to verify setup
 4. Check provider-specific documentation:
-   - Ollama: [https://ollama.ai/](https://ollama.ai/)
-   - HuggingFace: [https://huggingface.co/docs/api-inference/index](https://huggingface.co/docs/api-inference/index)
+    - Ollama: [https://ollama.ai/](https://ollama.ai/)
+    - HuggingFace: [https://huggingface.co/docs/api-inference/index](https://huggingface.co/docs/api-inference/index)
 
 ## Credits
 
@@ -357,3 +357,9 @@ Built with:
 - Ollama for local LLM inference
 - Plotly for interactive visualizations
 - ReportLab for PDF generation
+
+## About the Creator
+
+**Lugas Raka** - Product Manager & Developer
+
+Connect on LinkedIn: [https://www.linkedin.com/in/lugasraka/](https://www.linkedin.com/in/lugasraka/)
