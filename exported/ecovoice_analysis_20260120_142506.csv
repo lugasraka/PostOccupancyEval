@@ -1,0 +1,144 @@
+Date,Zone,Feedback,Sentiment_Score,Sentiment_Label,Category
+2026-01-10,Zone-3A,It's absolutely freezing in here every afternoon. The heating system needs attention.,0.2,Positive,Thermal
+2026-01-10,Zone-2B,The lighting is way too bright near the windows. Causing severe glare on monitors.,0.4,Positive,Lighting
+2026-01-10,Zone-1C,Great working environment today. Very quiet and productive atmosphere.,0.4,Positive,Acoustic
+2026-01-11,Zone-3A,Still freezing cold in the afternoon. This has been going on for weeks!,-0.75,Negative,Thermal
+2026-01-11,Zone-2B,Need blinds urgently. The sun glare makes it impossible to see my screen.,-0.6666666666666666,Negative,Lighting
+2026-01-11,Zone-4D,Temperature is perfect and air quality is great. Very comfortable.,0.7733333333333334,Positive,Thermal
+2026-01-12,Zone-3A,The HVAC system seems broken. It's like working in a refrigerator.,-0.4,Negative,Thermal
+2026-01-12,Zone-1C,Love the new plants! Makes the office feel fresh and welcoming.,0.3234848484848485,Positive,Air Quality
+2026-01-12,Zone-2B,Glare problem persists. Several colleagues have complained about headaches.,-0.15,Negative,Thermal
+2026-01-12,Zone-4D,Excellent temperature control. Best zone in the building!,1.0,Positive,Thermal
+2026-01-13,Zone-3A,Freezing again. Had to bring a space heater from home.,0.0,Neutral,Thermal
+2026-01-13,Zone-2B,Windows need shading solutions. This is affecting productivity.,0.0,Neutral,Lighting
+2026-01-13,Zone-1C,A bit noisy during lunch hours but manageable otherwise.,0.0,Neutral,Acoustic
+2026-01-13,Zone-4D,Very satisfied with the environment. Keep up the good work!,0.7625,Positive,General
+2026-01-14,Zone-3A,Temperature dropped to uncomfortable levels after 2pm.,-0.5,Negative,Thermal
+2026-01-14,Zone-2B,The bright sunlight is unbearable. Please install blinds.,0.7000000000000001,Positive,Lighting
+2026-01-14,Zone-1C,Good air quality and comfortable temperature today.,0.55,Positive,Thermal
+2026-01-14,Zone-5E,Strange chemical smell coming from somewhere. Concerning.,-0.05,Neutral,Air Quality
+2026-01-15,Zone-3A,Cold draft coming from the vents. Very uncomfortable to work.,-0.625,Negative,Thermal
+2026-01-15,Zone-2B,Finally got some temporary blinds. Slight improvement but need permanent solution.,-0.08333333333333333,Neutral,Lighting
+2026-01-15,Zone-4D,Perfect as always. Thank you maintenance team!,1.0,Positive,General
+2026-01-15,Zone-5E,The odor from yesterday is gone. Thank you for addressing it quickly.,0.3333333333333333,Positive,Air Quality
+2026-01-16,Zone-3A,Heating improved slightly but still too cold after lunch.,-0.3833333333333333,Negative,Thermal
+2026-01-16,Zone-2B,Temporary blinds fell down. Back to square one with the glare.,-0.07777777777777778,Neutral,Lighting
+2026-01-16,Zone-1C,Very pleased with the acoustic improvements. Much quieter now.,0.42500000000000004,Positive,Acoustic
+2026-01-16,Zone-4D,Comfortable temperature and good lighting. No complaints.,0.55,Positive,Thermal
+2026-01-17,Zone-3A,Maintenance came to check the HVAC. Hoping for improvement.,0.0,Neutral,Thermal
+2026-01-17,Zone-2B,Desperate for proper window treatments. The glare is unbearable.,-0.3,Negative,Lighting
+2026-01-17,Zone-1C,Peaceful and productive environment. Well maintained.,0.25,Positive,Thermal
+2026-01-17,Zone-5E,Air feels a bit stuffy today. Could use better ventilation.,0.5,Positive,Air Quality
+2026-01-18,Zone-3A,HVAC fixed! Temperature is finally comfortable. Thank you!,0.3125,Positive,Thermal
+2026-01-18,Zone-2B,Still waiting for blinds. Three weeks of complaints and no action.,-0.05,Neutral,Lighting
+2026-01-18,Zone-4D,Consistently comfortable. This zone should be the standard.,0.2,Positive,General
+2026-01-18,Zone-5E,Ventilation seems better today. Much fresher air.,0.35,Positive,Air Quality
+2026-01-19,Zone-3A,Temperature holding steady. Great improvement from last week.,0.32222222222222224,Positive,Thermal
+2026-01-19,Zone-2B,Management promised blinds next week. Finally some progress.,0.0,Neutral,Lighting
+2026-01-19,Zone-1C,"Excellent workspace. Quiet, comfortable, and well-lit.",0.4666666666666666,Positive,Thermal
+2026-01-19,Zone-5E,Good air quality today. The ventilation fix seems to be working.,0.7,Positive,Air Quality
+2026-01-20,Zone-1A,Coffee machine broken again. Third time this month!,-0.2,Negative,Thermal
+2026-01-20,Zone-2B,Waiting for the promised blinds. Fingers crossed.,0.0,Neutral,Lighting
+2026-01-20,Zone-3B,Restroom on this floor is out of order. Long walk to other floors.,-0.0875,Neutral,Space
+2026-01-20,Zone-4D,Temperature perfect as usual. Very comfortable environment.,0.42333333333333334,Positive,Thermal
+2026-01-20,Zone-5E,Some noise from construction outside but manageable.,0.0,Neutral,Acoustic
+2026-01-21,Zone-1A,Elevator #2 is extremely slow during morning rush hour.,-0.30000000000000004,Negative,General
+2026-01-21,Zone-1C,WiFi connection dropping frequently. Impacting work.,0.1,Neutral,Thermal
+2026-01-21,Zone-2B,New blinds installed today! Huge improvement already.,0.2852272727272727,Positive,Lighting
+2026-01-21,Zone-3A,Temperature remains consistent. Problem seems resolved.,0.25,Positive,Thermal
+2026-01-21,Zone-6F,Printer keeps jamming. Need maintenance or replacement.,0.0,Neutral,Thermal
+2026-01-22,Zone-1A,Water fountain not working. Have to go downstairs.,0.0,Neutral,General
+2026-01-22,Zone-1C,WiFi still unstable. IT came by but issue persists.,0.0,Neutral,General
+2026-01-22,Zone-2B,The new blinds are perfect! No more glare issues.,0.2954545454545454,Positive,Lighting
+2026-01-22,Zone-3B,Restroom back in service. Thanks for the quick fix.,0.17777777777777778,Positive,Thermal
+2026-01-22,Zone-4D,Lighting could be slightly dimmer in the afternoon.,-0.16666666666666666,Negative,Lighting
+2026-01-23,Zone-1A,Coffee machine fixed! Building services team is great.,0.4625,Positive,Thermal
+2026-01-23,Zone-1C,WiFi problems resolved. Running smoothly now.,0.4,Positive,General
+2026-01-23,Zone-2C,Desk area too hot. Thermostat seems stuck at high temp.,0.20500000000000002,Positive,Thermal
+2026-01-23,Zone-3A,Comfortable all day. HVAC repair working well.,0.4,Positive,Thermal
+2026-01-23,Zone-6F,New printer arrived and installed. Much faster!,0.19318181818181818,Positive,General
+2026-01-24,Zone-2C,Still overheating. Desk fan brought from home as temporary solution.,0.0,Neutral,Thermal
+2026-01-24,Zone-3A,Great working conditions. Temperature and lighting optimal.,0.8,Positive,Thermal
+2026-01-24,Zone-4D,Slight humming noise from the air vents. Not urgent.,-0.16666666666666666,Negative,Acoustic
+2026-01-24,Zone-5E,Conference room projector not working. Important meeting tomorrow.,0.4,Positive,Space
+2026-01-24,Zone-6F,Lighting in the corridor is too dim. Safety concern.,0.1,Neutral,Lighting
+2026-01-25,Zone-1A,Meeting room chairs are worn out and uncomfortable.,-0.5,Negative,Space
+2026-01-25,Zone-2C,Maintenance adjusted the thermostat. Finally cooling down!,-0.09722222222222222,Neutral,Thermal
+2026-01-25,Zone-3B,Could use more natural light. Area feels a bit dark.,0.2125,Positive,Lighting
+2026-01-25,Zone-4D,The vents are quiet again. Must have been cleaned.,0.0,Neutral,Acoustic
+2026-01-25,Zone-5E,Projector fixed just in time. Thank you IT team!,0.125,Positive,General
+2026-01-26,Zone-1C,Love the new ergonomic chairs. Much better for posture.,0.37878787878787873,Positive,Space
+2026-01-26,Zone-2B,Everything working perfectly. Very satisfied occupant.,0.65,Positive,General
+2026-01-26,Zone-2C,Temperature comfortable now. Quick response appreciated.,0.3111111111111111,Positive,Thermal
+2026-01-26,Zone-3A,Consistent comfort level maintained. Excellent work.,0.625,Positive,General
+2026-01-26,Zone-6F,Corridor lights replaced. Much brighter and safer now.,0.2,Positive,Lighting
+2026-01-27,Zone-1A,Kitchen microwave making strange noises. Might be unsafe.,-0.05,Neutral,Acoustic
+2026-01-27,Zone-2B,Comfortable environment as expected. No complaints.,0.15000000000000002,Positive,General
+2026-01-27,Zone-3B,Motion sensor lights not working properly. Too dark sometimes.,-0.075,Neutral,Lighting
+2026-01-27,Zone-4D,Ideal conditions today. Temperature humidity perfect.,0.95,Positive,Thermal
+2026-01-27,Zone-5E,Air quality excellent. Good ventilation throughout.,0.85,Positive,Air Quality
+2026-01-28,Zone-1A,Microwave replaced with new one. Much appreciated!,0.19318181818181818,Positive,Thermal
+2026-01-28,Zone-1C,Slight draft near the window. Could use weatherstripping.,-0.033333333333333326,Neutral,Lighting
+2026-01-28,Zone-2C,Temperature control has been good since the adjustment.,0.7,Positive,Thermal
+2026-01-28,Zone-3A,Another good day. No temperature issues.,0.7,Positive,Thermal
+2026-01-28,Zone-3B,Motion sensors fixed. Lighting working correctly now.,0.1,Neutral,Lighting
+2026-01-29,Zone-1A,Water pressure in restroom very low. Difficult to wash hands.,-0.25,Negative,Space
+2026-01-29,Zone-2B,Consistently comfortable. Best zone to work in.,0.7,Positive,General
+2026-01-29,Zone-4D,Small water leak spotted near the window sill.,-0.075,Neutral,Lighting
+2026-01-29,Zone-5E,Copy room getting crowded. Could use better organization.,0.5,Positive,Space
+2026-01-29,Zone-6F,Desk lamp flickering. Might need new bulb or fixture.,0.13636363636363635,Positive,Lighting
+2026-01-30,Zone-1A,Water pressure fixed! Good flow now.,0.4125,Positive,General
+2026-01-30,Zone-1C,Draft sealed. Window area much more comfortable.,0.45,Positive,Thermal
+2026-01-30,Zone-2B,Excellent working environment. Keep it up!,1.0,Positive,General
+2026-01-30,Zone-3A,Temperature perfect all day long.,0.475,Positive,Thermal
+2026-01-30,Zone-4D,Maintenance checked the leak. Being monitored for now.,0.0,Neutral,General
+2026-01-31,Zone-1A,Door closer mechanism broken. Door slams loudly.,-0.15000000000000002,Negative,Acoustic
+2026-01-31,Zone-2C,Some colleagues sneezing. Air filters might need changing.,0.0,Neutral,General
+2026-01-31,Zone-3B,Could benefit from some indoor plants. Feels sterile.,0.0,Neutral,General
+2026-01-31,Zone-4D,The window leak seems to have stopped after inspection.,0.0,Neutral,Lighting
+2026-01-31,Zone-6F,Lamp fixed. New LED bulb installed.,0.11818181818181818,Positive,Lighting
+2026-02-01,Zone-1A,Door fixed quickly. No more slamming. Thank you!,-0.10625,Negative,General
+2026-02-01,Zone-2B,Noticing the same air quality issue as Zone-2C. Dusty feeling.,-0.2,Negative,Air Quality
+2026-02-01,Zone-2C,Air quality concerns. Should check HVAC filters.,0.0,Neutral,Thermal
+2026-02-01,Zone-5E,Break room fridge not cooling properly. Food safety issue.,0.0,Neutral,Thermal
+2026-02-01,Zone-6F,Pleasant working environment. No issues today.,0.7333333333333334,Positive,General
+2026-02-02,Zone-1C,Parking lot lighting inadequate. Safety concern for evening workers.,0.0,Neutral,Lighting
+2026-02-02,Zone-2B,Air feels better today. Must have changed the filters.,0.5,Positive,General
+2026-02-02,Zone-2C,Fresh air circulating well. Filter change made a difference.,0.3,Positive,Air Quality
+2026-02-02,Zone-3A,Comfortable as always. No complaints.,0.4,Positive,General
+2026-02-02,Zone-5E,New fridge delivered. Much better than the old one.,0.24545454545454545,Positive,General
+2026-02-03,Zone-1A,Hot water not available in restroom. Cold hands!,-0.2333333333333333,Negative,Thermal
+2026-02-03,Zone-3B,Received the requested plants! Space looks much better.,0.5,Positive,Thermal
+2026-02-03,Zone-4D,Everything functioning well. Comfortable workspace.,0.4,Positive,Thermal
+2026-02-03,Zone-5E,Really appreciate the new fridge. Works perfectly.,0.4454545454545455,Positive,General
+2026-02-03,Zone-6F,Printer running low on toner. Should order soon.,0.0,Neutral,General
+2026-02-04,Zone-1A,Hot water restored. Plumbing team was very efficient.,0.225,Positive,Thermal
+2026-02-04,Zone-1C,Additional parking lot lights installed. Much safer now!,0.25,Positive,Lighting
+2026-02-04,Zone-2B,Optimal conditions maintained. Very happy here.,1.0,Positive,General
+2026-02-04,Zone-3A,Temperature and lighting perfect combination.,1.0,Positive,Thermal
+2026-02-04,Zone-6F,Toner cartridges restocked. Printer ready to go.,0.2,Positive,General
+2026-02-05,Zone-1A,Morning sun too bright in east-facing areas. Need window film.,0.7000000000000001,Positive,Lighting
+2026-02-05,Zone-2C,Occasional weird smell from the vents. Not sure what it is.,-0.25,Negative,Air Quality
+2026-02-05,Zone-3B,Plants looking healthy. Makes the workspace more inviting.,0.5,Positive,Thermal
+2026-02-05,Zone-4D,Minor temperature fluctuation but overall comfortable.,0.11666666666666668,Positive,Thermal
+2026-02-05,Zone-5E,Conference room whiteboard needs cleaning supplies.,0.0,Neutral,Space
+2026-02-06,Zone-1A,Window film would really help with morning glare.,0.2,Positive,Lighting
+2026-02-06,Zone-2B,Everything working as it should. No feedback needed.,0.0,Neutral,Thermal
+2026-02-06,Zone-2C,Odor identified and cleaning scheduled. Thanks for quick action.,0.2111111111111111,Positive,Thermal
+2026-02-06,Zone-3A,Another perfect day in this zone.,1.0,Positive,General
+2026-02-06,Zone-5E,Whiteboard supplies restocked. Ready for meetings.,0.2,Positive,General
+2026-02-07,Zone-1C,Space heater under desk tripping circuit breaker.,0.0,Neutral,Thermal
+2026-02-07,Zone-2B,Consistently pleasant environment. Well maintained.,0.7333333333333334,Positive,General
+2026-02-07,Zone-3B,Love the greenery! Improves mood and air quality.,0.625,Positive,Air Quality
+2026-02-07,Zone-4D,Slight musty smell near storage area. Should investigate.,-0.033333333333333326,Neutral,Air Quality
+2026-02-07,Zone-6F,Desk area clean and well-organized. Happy with workspace.,0.5833333333333334,Positive,Space
+2026-02-08,Zone-1A,Window film installed! Glare problem solved.,0.0,Neutral,Lighting
+2026-02-08,Zone-1C,Electrician checked outlets. Circuit issue resolved.,0.0,Neutral,General
+2026-02-08,Zone-2C,Vent cleaning done. Fresh air flowing nicely.,0.44999999999999996,Positive,Air Quality
+2026-02-08,Zone-3A,Maintaining excellent standards. Very satisfied.,0.825,Positive,General
+2026-02-08,Zone-4D,Storage area inspected. Humidity control improved.,0.0,Neutral,Thermal
+2026-02-09,Zone-1A,Much better lighting now. No more squinting!,0.09375,Neutral,Lighting
+2026-02-09,Zone-2B,Perfect working conditions. Couldn't ask for more.,0.75,Positive,General
+2026-02-09,Zone-3B,Temperature slightly warm today. Minor concern.,0.27499999999999997,Positive,Thermal
+2026-02-09,Zone-5E,Ice machine making loud noises. Needs attention.,0.1,Neutral,Acoustic
+2026-02-09,Zone-6F,All facilities functioning well. Good day overall.,0.35,Positive,Thermal
