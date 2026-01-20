@@ -2,6 +2,12 @@
 
 AI-driven building occupant feedback analysis tool with dual LLM provider support (local + cloud).
 
+## Try the Demo
+
+🚀 **Live Demo**: [https://postoccupancyeval-2026.streamlit.app/](https://postoccupancyeval-2026.streamlit.app/)
+
+Test the app directly in your browser without any installation!
+
 ## Features
 
 - **Sentiment Analysis**: Automatic sentiment scoring and categorization of occupant feedback
